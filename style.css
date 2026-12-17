@@ -193,15 +193,33 @@ a:hover { color: var(--rouge); }
 
 /* ─── DÉFI 1 — L'ouverture de l'édito ────────────────────── */
 
+.chapo::first-letter {
+  float: left;
+  font-size: 4rem;
+  color: red;
+  line-height: 0.8rem;
+  margin-right: 0.08rem;
+}
 
+.chapo::first-line {
+  font-variant: small-caps;
+}
 
 /* ─── DÉFI 2 — Les puces du sommaire ─────────────────────── */
 
-
+.sommaire li::marker {
+  content: "✳ ";
+}
 
 /* ─── DÉFI 3 — Les étapes numérotées ─────────────────────── */
 
+.etapes li {
+  list-style: circle;
+}
 
+.etapes li::marker {
+  color: red;
+}
 
 /* ─── DÉFI 4 — La signature de la citation ───────────────── */
 
